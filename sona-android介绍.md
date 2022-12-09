@@ -27,3 +27,24 @@ sona-android 项目包含7个模块
 - 基础组件通过消息机制抛出消息，插件层通过回调的方式通知业务方
 - 房间只提供进入、离开等基本能力，业务只有注册相应的插件，房间才具备相应的能力
 - 执行除房间具备的能力，需要先从房间获取相应的插件，然后执行插件对应的能力
+
+#### 项目配置
+- demo服务配置 
+```
+package cn.bixin.sona.demo.constant
+
+object Config {
+    const val MERCURY_IP = "x.x.x.x" // 配置长连服务ip
+    const val MERCURY_PORT = 8080 // 配置长连服务端口
+    const val DEMO_HOST = "http://x.x.x.x" // 配置demo服务host
+}
+```
+- sona服务配置
+配置sona服务host
+```
+package cn.bixin.sona.util;
+
+public interface SonaConstant {
+    String API_RELEASE = "http://x.x.x.x"; // 配置sona服务host
+}
+```
